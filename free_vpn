@@ -15,64 +15,29 @@ vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.99.0:443?type=ws&security=t
 vless://3567e0e2-41a5-49e5-9531-dd89b61bb3fc@152.53.184.30:443?type=xhttp&security=tls&sni=mama3a.baklajann.ru&fp=chrome&alpn=h2%2Chttp%2F1.1&path=%2F&host=mama3a.baklajann.ru&mode=auto#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.77.118.7:52014?encryption=none&security=reality&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random#VLESS%20DK
 vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?&security=reality&flow=xtls-rprx-vision&pbk=ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE&sid=0ce2fa2646efd228&fp=chrome&sni=city-notes.ru&type=tcp&headerType=none&host=city-notes.ru&path=%2F
-{  "target": "n154351.tidalcache.com:443",
-  "serverNames": ["n154351.tidalcache.com"],
-  "serverName": "n154351.tidalcache.com",
-  "password": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d",
-  "remarks": "🇩🇪 Для ТЕЛЕГРАМ №2"
-  },
-  "limitFallbackDownload": {
-    "afterBytes": 0,
-    "bytesPerSec": 0,
-    "burstBytesPerSec": 0
-  },
-{  "target": "bogatyr.kemerovo.online:443",
-  "serverNames": ["bogatyr.kemerovo.online"],
-  "serverName": "bogatyr.kemerovo.online",
-  "password": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-  "remarks": "🇩🇪Для ТЕЛЕГРАМ"
-  },
-  "limitFallbackDownload": {
-    "afterBytes": 0,
-    "bytesPerSec": 0,
-    "burstBytesPerSec": 0
-  },
-
-  "target": "bogatyr.kemerovo.online:443",
-  "serverNames": ["bogatyr.kemerovo.online"],
-  "serverName": "bogatyr.kemerovo.online",
-  "password": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-  "remarks": "🇩🇪Для ТЕЛЕГРАМ"
-  },
-  "limitFallbackDownload": {
-    "afterBytes": 0,
-    "bytesPerSec": 0,
-    "burstBytesPerSec": 0
-  },
-
-  
-  "spiderX": "/blog",
-  "maxTimeDiff": 0,
-  "show": false,
-  "minClientVer": "1.8.6",
-  "maxClientVer": "1.8.15",
-  "fingerprint": "chrome",
-  "xver": 0
-}
 [
   {
-    "server": "109.201.152.181",
-    "server_port": 443,
-    "password": "shadowsocks",
-    "method": "aes-128-cfb",
-    "remarks": "🇳🇱 Нидерланды (Dimonovich)",
-    "route": "all",
-    "remote_dns": "one.one.one.one",
-    "ipv6": false,
-    "metered": false,
-    "proxy_apps": {
-      "enabled": false
-    },
-    "udpdns": false
+    "target": "n154351.tidalcache.com:443",
+    "serverNames": ["n154351.tidalcache.com"],
+    "serverName": "n154351.tidalcache.com",
+    "password": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d",
+    "remarks": "🇩🇪 Для ТЕЛЕГРАМ №2",
+    "limitFallbackDownload": {
+      "afterBytes": 0,
+      "bytesPerSec": 0,
+      "burstBytesPerSec": 0
+    }
+  },
+  {
+    "target": "bogatyr.kemerovo.online:443",
+    "serverNames": ["bogatyr.kemerovo.online"],
+    "serverName": "bogatyr.kemerovo.online",
+    "password": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+    "remarks": "🇩🇪 Для ТЕЛЕГРАМ",
+    "limitFallbackDownload": {
+      "afterBytes": 0,
+      "bytesPerSec": 0,
+      "burstBytesPerSec": 0
+    }
   }
 ]
